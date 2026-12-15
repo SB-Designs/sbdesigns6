@@ -160,8 +160,19 @@ export const Frame = (): JSX.Element => {
 
   return (
     <div className="min-h-screen bg-slate-800 text-white font-['Kumbh_Sans'] overflow-x-hidden">
+      <a
+        href="https://pantograph.is-a.dev"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed top-0 left-0 right-0 z-[60] flex h-11 items-center justify-center gap-2 bg-yellow-400 px-4 text-sm font-bold text-slate-950 transition-colors duration-300 hover:bg-yellow-300"
+        data-testid="banner-pantograph"
+      >
+        <span>SB Designs will soon be pantograph.</span>
+        <span aria-hidden="true" className="text-lg leading-none">→</span>
+      </a>
+
       {/* Fixed Header with Liquid Glass Effect */}
-      <header className={`fixed top-0 left-0 right-0 z-50 px-4 py-4 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>      
+      <header className={`fixed top-11 left-0 right-0 z-50 px-4 py-4 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>
         <div className="flex items-center justify-between max-w-sm lg:max-w-md mx-auto bg-white/10 backdrop-blur-md rounded-full px-6 py-3 border border-white/20">
           <div className="flex items-center gap-2">
             <img
