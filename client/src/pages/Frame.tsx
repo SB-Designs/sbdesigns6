@@ -162,15 +162,12 @@ export const Frame = (): JSX.Element => {
     <div className="min-h-screen bg-[#F2EDE9] text-[#1F512A] font-['DM_Sans'] overflow-x-hidden">
       {/* Fixed Header with Liquid Glass Effect */}
       <header className={`fixed top-0 left-0 right-0 z-50 px-4 py-4 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>      
-        <div className="flex items-center justify-between max-w-sm lg:max-w-md mx-auto bg-[#EBEBEB]/80 backdrop-blur-md rounded-full px-6 py-3 border border-[#1F512A]/20">
-          <div className="flex items-center gap-2">
-            <img
-              className="h-6 w-auto"
-              alt="pantograph Logo"
-              src="/assets/pantograph-mark.svg"
-            />
-            <span className="text-sm font-medium">pantograph</span>
-          </div>
+        <div className="flex items-center justify-between max-w-lg mx-auto bg-[#EBEBEB]/80 backdrop-blur-md rounded-full px-4 py-4 border border-[#1F512A]/20">
+          <img
+            className="h-7 w-auto max-w-[150px]"
+            alt="pantograph"
+            src="/assets/pantograph-logo.svg"
+          />
           <div className="flex gap-1">
             {navigationItems.map((item, index) => (
               <Button
@@ -178,7 +175,7 @@ export const Frame = (): JSX.Element => {
                 variant="ghost"
                 size="sm"
                 onClick={() => scrollToSection(item.href)}
-                className={`text-xs px-3 py-1 text-[#1F512A]/80 hover:text-[#1F512A] hover:bg-[#1F512A]/10 rounded-full transition-all duration-500 hover:scale-105 ${isVisible ? 'animate-slide-in-right' : ''}`}
+                className={`text-xs px-2 py-1 text-[#1F512A]/80 hover:text-[#1F512A] hover:bg-[#1F512A]/10 rounded-full transition-all duration-500 hover:scale-105 ${isVisible ? 'animate-slide-in-right' : ''}`}
                 style={{ animationDelay: `${index * 100}ms` }}
                 data-testid={`nav-${item.href.slice(1)}`}
               >
@@ -368,11 +365,10 @@ export const Frame = (): JSX.Element => {
         <div className="max-w-sm lg:max-w-md mx-auto text-center space-y-6">  
           <div className="flex items-center justify-center gap-3 mb-6 animate-fade-in-up">  
             <img  
-              className="h-8 w-auto"
+              className="h-10 w-auto"
               alt="pantograph Logo"  
               src="/assets/pantograph-mark.svg"  
             />  
-            <span className="text-xl font-medium text-[#1F512A]">pantograph</span>  
           </div>  
           <p className="text-[#1F512A]/80 text-sm animate-fade-in-up delay-200" data-testid="text-copyright">© pantograph {new Date().getFullYear()}</p>
         </div>  
