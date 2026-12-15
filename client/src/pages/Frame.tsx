@@ -13,7 +13,7 @@ const projectsData = [
     description: "Portable in-flight entertainment.",
     image: "/assets/aeromix.png",
     status: "IN DEVELOPMENT",
-    statusColor: "bg-orange-500",
+    statusColor: "bg-[#1F512A]",
     link: "https://aeromix.pages.dev",
   },
   {
@@ -21,7 +21,7 @@ const projectsData = [
     description: "Drive a bus in a to-scale replica of Chelmsford, Essex.",
     image: "/assets/cbs.png",
     status: "IN DEVELOPMENT",
-    statusColor: "bg-orange-500",
+    statusColor: "bg-[#1F512A]",
     link: "https://transport.pages.dev",
   },
   {
@@ -29,7 +29,7 @@ const projectsData = [
     description: "An all new video game. (by HeadQR)",
     image: "/assets/headqr.png",
     status: "IN DEVELOPMENT",
-    statusColor: "bg-orange-500",
+    statusColor: "bg-[#1F512A]",
     link: "https://github.com/headqr",
   },
   {
@@ -45,7 +45,7 @@ const projectsData = [
     description: "A bus ticketing system.",
     image: "/assets/ticketnow.png",
     status: "IN DEVELOPMENT",
-    statusColor: "bg-orange-500",
+    statusColor: "bg-[#1F512A]",
     link: "https://github.com/point2pointuk",
   },
   {
@@ -53,7 +53,7 @@ const projectsData = [
     description: "The UK railway station game.",
     image: "/assets/trackle.png",
     status: "BETA PROGRAMME",
-    statusColor: "bg-green-500",
+    statusColor: "bg-[#1F512A]",
     link: "https://trackle.pages.dev",
   },
   {
@@ -61,7 +61,7 @@ const projectsData = [
     description: "A wellbeing and mental health app. (by Zenity Team)",
     image: "/assets/zenity.png",
     status: "IN DEVELOPMENT",
-    statusColor: "bg-orange-500",
+    statusColor: "bg-[#1F512A]",
     link: "https://github.com/zenitydevs",
   },
 ];
@@ -159,17 +159,17 @@ export const Frame = (): JSX.Element => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-slate-800 text-white font-['Kumbh_Sans'] overflow-x-hidden">
+    <div className="min-h-screen bg-[#F2EDE9] text-[#1F512A] font-['Kumbh_Sans'] overflow-x-hidden">
       {/* Fixed Header with Liquid Glass Effect */}
       <header className={`fixed top-0 left-0 right-0 z-50 px-4 py-4 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>      
-        <div className="flex items-center justify-between max-w-sm lg:max-w-md mx-auto bg-white/10 backdrop-blur-md rounded-full px-6 py-3 border border-white/20">
+        <div className="flex items-center justify-between max-w-sm lg:max-w-md mx-auto bg-[#EBEBEB]/80 backdrop-blur-md rounded-full px-6 py-3 border border-[#1F512A]/20">
           <div className="flex items-center gap-2">
             <img
               className="w-4 h-6"
-              alt="SB Designs Logo"
-              src="/assets/icon.png"
+              alt="pantograph Logo"
+              src="/assets/pantograph-mark.svg"
             />
-            <span className="text-sm font-medium">SB Designs</span>
+            <span className="text-sm font-medium">pantograph</span>
           </div>
           <div className="flex gap-1">
             {navigationItems.map((item, index) => (
@@ -178,7 +178,7 @@ export const Frame = (): JSX.Element => {
                 variant="ghost"
                 size="sm"
                 onClick={() => scrollToSection(item.href)}
-                className={`text-xs px-3 py-1 text-white/80 hover:text-white hover:bg-white/20 rounded-full transition-all duration-500 hover:scale-105 ${isVisible ? 'animate-slide-in-right' : ''}`}
+                className={`text-xs px-3 py-1 text-[#1F512A]/80 hover:text-[#1F512A] hover:bg-[#1F512A]/10 rounded-full transition-all duration-500 hover:scale-105 ${isVisible ? 'animate-slide-in-right' : ''}`}
                 style={{ animationDelay: `${index * 100}ms` }}
                 data-testid={`nav-${item.href.slice(1)}`}
               >
@@ -191,14 +191,14 @@ export const Frame = (): JSX.Element => {
       {/* Hero Section - Full Height */}
       <section className="min-h-screen flex items-center justify-center px-4 text-center relative overflow-hidden">
         <div className={`max-w-lg lg:max-w-xl mx-auto space-y-8 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
-          <h1 className={`text-4xl lg:text-6xl xl:text-7xl font-bold leading-tight text-white transition-all duration-1200 ${isVisible ? 'animate-fade-in-up' : ''}`}> 
+          <h1 className={`text-4xl lg:text-6xl xl:text-7xl font-bold leading-tight text-[#1F512A] transition-all duration-1200 ${isVisible ? 'animate-fade-in-up' : ''}`}> 
             Coding From Track to Taxiway
           </h1> 
-          <p className={`text-base lg:text-xl text-white/90 font-medium transition-all duration-1200 delay-300 ${isVisible ? 'animate-fade-in-up' : ''}`}> 
-            We're SB Designs, experienced in building travel and transport apps, games and more!
+          <p className={`text-base lg:text-xl text-[#1F512A]/90 font-medium transition-all duration-1200 delay-300 ${isVisible ? 'animate-fade-in-up' : ''}`}> 
+            We're pantograph, experienced in building travel and transport apps, games and more!
           </p> 
           <Button 
-            className="bg-teal-500 hover:bg-teal-600 text-white px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1" 
+            className="bg-[#1F512A] hover:bg-[#163B20] text-[#F2EDE9] px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1" 
             data-testid="button-explore" 
             onClick={() => scrollToSection('#projects')}
           > 
@@ -206,17 +206,17 @@ export const Frame = (): JSX.Element => {
           </Button>
         </div>
         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-          <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
-            <div className="w-1 h-3 bg-white/60 rounded-full mt-2 animate-scroll-indicator"></div>
+          <div className="w-6 h-10 border-2 border-[#1F512A]/30 rounded-full flex justify-center">
+            <div className="w-1 h-3 bg-[#1F512A]/60 rounded-full mt-2 animate-scroll-indicator"></div>
           </div>
         </div>
       </section> 
       {/* About Us Section */} 
       <section id="about" className="px-4 py-12">
         <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('about') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
-          <h2 className={`text-2xl lg:text-3xl font-bold text-white transition-all duration-800 ${visibleSections.has('about') ? 'animate-slide-in-left' : ''}`} data-testid="heading-about">About Us</h2> 
-          <p className={`text-white/90 text-base lg:text-lg leading-relaxed font-medium transition-all duration-800 delay-200 ${visibleSections.has('about') ? 'animate-slide-in-right' : ''}`}> 
-            Founded in 2022, we are SB Designs, a small technology company from 
+          <h2 className={`text-2xl lg:text-3xl font-bold text-[#1F512A] transition-all duration-800 ${visibleSections.has('about') ? 'animate-slide-in-left' : ''}`} data-testid="heading-about">About Us</h2> 
+          <p className={`text-[#1F512A]/90 text-base lg:text-lg leading-relaxed font-medium transition-all duration-800 delay-200 ${visibleSections.has('about') ? 'animate-slide-in-right' : ''}`}> 
+            Founded in 2022, we are pantograph, a small technology company from 
             London, United Kingdom. We specialise in app/website development, as 
             well as graphic design. Most of our projects are based on travel and 
             aviation, as well as user-friendly apps to try to help improve your 
@@ -227,12 +227,12 @@ export const Frame = (): JSX.Element => {
       {/* Projects Section */} 
       <section id="projects" className="px-4 py-12"> 
         <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('projects') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
-          <h2 className={`text-2xl lg:text-3xl font-bold text-white transition-all duration-800 ${visibleSections.has('projects') ? 'animate-slide-in-left' : ''}`} data-testid="heading-projects">Projects</h2>  
+          <h2 className={`text-2xl lg:text-3xl font-bold text-[#1F512A] transition-all duration-800 ${visibleSections.has('projects') ? 'animate-slide-in-left' : ''}`} data-testid="heading-projects">Projects</h2>  
           <div className="grid grid-cols-1 gap-4">  
             {projectsData.map((project, index) => (
               <Card
                 key={index}
-                className={`bg-slate-700/80 border-slate-600/60 overflow-hidden backdrop-blur-sm cursor-pointer hover:bg-slate-700/90 hover:border-slate-500/60 transition-all duration-500 shadow-lg hover:shadow-xl hover:scale-105 hover:-translate-y-2 ${visibleSections.has('projects') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}
+                className={`bg-[#EBEBEB] border-[#1F512A]/20 overflow-hidden backdrop-blur-sm cursor-pointer hover:bg-[#E8E8E8] hover:border-[#1F512A]/40 transition-all duration-500 shadow-lg hover:shadow-xl hover:scale-105 hover:-translate-y-2 ${visibleSections.has('projects') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}
                 style={{ animationDelay: `${index * 100}ms` }}
                 data-testid={`card-project-${index}`}
                 onClick={() => window.open(project.link, '_blank')}
@@ -245,15 +245,15 @@ export const Frame = (): JSX.Element => {
                       src={project.image}  
                     />
                     <div className="flex-1 min-w-0"> 
-                      <h3 className="font-bold text-base mb-1 text-white" data-testid={`text-title-${index}`}> 
+                      <h3 className="font-bold text-base mb-1 text-[#1F512A]" data-testid={`text-title-${index}`}> 
                         {project.title}  
                       </h3> 
-                      <p className="text-white/85 text-sm mb-2" data-testid={`text-description-${index}`}> 
+                      <p className="text-[#1F512A]/85 text-sm mb-2" data-testid={`text-description-${index}`}> 
                         {project.description}  
                       </p> 
                       {project.status && (
                         <span  
-                          className={`inline-block px-3 py-1 rounded-full text-xs font-medium text-white ${project.statusColor} animate-pulse`} 
+                          className={`inline-block px-3 py-1 rounded-full text-xs font-medium text-[#F2EDE9] ${project.statusColor} animate-pulse`} 
                           data-testid={`status-${index}`}
                         >
                           {project.status}  
@@ -270,12 +270,12 @@ export const Frame = (): JSX.Element => {
       {/* Subsidiaries Section */}  
       <section id="subsidiaries" className="px-4 py-12">  
         <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('subsidiaries') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
-          <h2 className={`text-2xl lg:text-3xl font-bold text-white transition-all duration-800 ${visibleSections.has('subsidiaries') ? 'animate-slide-in-left' : ''}`} data-testid="heading-subsidiaries">Companies</h2>  
+          <h2 className={`text-2xl lg:text-3xl font-bold text-[#1F512A] transition-all duration-800 ${visibleSections.has('subsidiaries') ? 'animate-slide-in-left' : ''}`} data-testid="heading-subsidiaries">Companies</h2>  
           <div className="grid grid-cols-1 gap-4">  
             {subsidiariesData.map((subsidiary, index) => (  
               <Card  
                 key={index}  
-                className={`bg-slate-700/80 border-slate-600/60 overflow-hidden backdrop-blur-sm cursor-pointer hover:bg-slate-700/90 hover:border-slate-500/60 transition-all duration-500 shadow-lg hover:shadow-xl hover:scale-105 hover:-translate-y-2 ${visibleSections.has('subsidiaries') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}  
+                className={`bg-[#EBEBEB] border-[#1F512A]/20 overflow-hidden backdrop-blur-sm cursor-pointer hover:bg-[#E8E8E8] hover:border-[#1F512A]/40 transition-all duration-500 shadow-lg hover:shadow-xl hover:scale-105 hover:-translate-y-2 ${visibleSections.has('subsidiaries') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}  
                 style={{ animationDelay: `${index * 150}ms` }}  
                 data-testid={`card-subsidiary-${index}`}  
                 onClick={() => window.open(subsidiary.link, '_blank')}  
@@ -288,10 +288,10 @@ export const Frame = (): JSX.Element => {
                       src={subsidiary.image}  
                     />  
                     <div className="flex-1 min-w-0">  
-                      <h3 className="font-bold text-base mb-1 text-white" data-testid={`text-subsidiary-title-${index}`}>  
+                      <h3 className="font-bold text-base mb-1 text-[#1F512A]" data-testid={`text-subsidiary-title-${index}`}>  
                         {subsidiary.title}  
                       </h3>  
-                      <p className="text-white/85 text-sm" data-testid={`text-subsidiary-description-${index}`}>  
+                      <p className="text-[#1F512A]/85 text-sm" data-testid={`text-subsidiary-description-${index}`}>  
                         {subsidiary.description}  
                       </p>  
                     </div>  
@@ -305,12 +305,12 @@ export const Frame = (): JSX.Element => {
       {/* Wallpapers Section */}  
       <section id="wallpapers" className="px-4 py-12">  
         <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('wallpapers') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
-          <h2 className={`text-2xl lg:text-3xl font-bold text-white transition-all duration-800 ${visibleSections.has('wallpapers') ? 'animate-slide-in-left' : ''}`} data-testid="heading-wallpapers">Wallpapers</h2>  
+          <h2 className={`text-2xl lg:text-3xl font-bold text-[#1F512A] transition-all duration-800 ${visibleSections.has('wallpapers') ? 'animate-slide-in-left' : ''}`} data-testid="heading-wallpapers">Wallpapers</h2>  
           <div className="grid grid-cols-1 gap-4">  
             {wallpapersData.map((wallpaper, index) => (  
               <Card  
                 key={index}  
-                className={`bg-slate-700/80 border-slate-600/60 overflow-hidden backdrop-blur-sm cursor-pointer hover:bg-slate-700/90 hover:border-slate-500/60 transition-all duration-500 shadow-lg hover:shadow-xl hover:scale-105 hover:-translate-y-2 ${visibleSections.has('wallpapers') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}  
+                className={`bg-[#EBEBEB] border-[#1F512A]/20 overflow-hidden backdrop-blur-sm cursor-pointer hover:bg-[#E8E8E8] hover:border-[#1F512A]/40 transition-all duration-500 shadow-lg hover:shadow-xl hover:scale-105 hover:-translate-y-2 ${visibleSections.has('wallpapers') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}  
                 style={{ animationDelay: `${index * 150}ms` }}  
                 data-testid={`card-wallpaper-${index}`}  
                 onClick={() => window.open(wallpaper.link, '_blank')}  
@@ -323,10 +323,10 @@ export const Frame = (): JSX.Element => {
                       src={wallpaper.image}  
                     />  
                     <div className="flex-1 min-w-0">  
-                      <h3 className="font-bold text-base mb-1 text-white" data-testid={`text-wallpaper-title-${index}`}>  
+                      <h3 className="font-bold text-base mb-1 text-[#1F512A]" data-testid={`text-wallpaper-title-${index}`}>  
                         {wallpaper.title}  
                       </h3>  
-                      <p className="text-white/85 text-sm" data-testid={`text-wallpaper-description-${index}`}>  
+                      <p className="text-[#1F512A]/85 text-sm" data-testid={`text-wallpaper-description-${index}`}>  
                         {wallpaper.description}  
                       </p>  
                     </div>  
@@ -340,21 +340,21 @@ export const Frame = (): JSX.Element => {
       {/* Contact Section */}  
       <section id="contact" className="px-4 py-12">  
         <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('contact') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
-          <h2 className={`text-2xl lg:text-3xl font-bold text-white transition-all duration-800 ${visibleSections.has('contact') ? 'animate-slide-in-left' : ''}`} data-testid="heading-contact">More</h2>  
+          <h2 className={`text-2xl lg:text-3xl font-bold text-[#1F512A] transition-all duration-800 ${visibleSections.has('contact') ? 'animate-slide-in-left' : ''}`} data-testid="heading-contact">More</h2>  
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">  
             {contactData.map((contact, index) => (
               <Card
                 key={index}
-                className={`bg-slate-700/80 border-slate-600/60 backdrop-blur-sm shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1 cursor-pointer ${visibleSections.has('contact') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}
+                className={`bg-[#EBEBEB] border-[#1F512A]/20 backdrop-blur-sm shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1 cursor-pointer ${visibleSections.has('contact') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}
                 style={{ animationDelay: `${index * 200}ms` }}
                 data-testid={`card-contact-${index}`}
                 onClick={() => window.open(contact.link, '_blank')}
               >
                 <CardContent className="p-5 text-center">  
-                  <h3 className="font-bold text-base mb-3 text-white" data-testid={`text-contact-title-${index}`}>  
+                  <h3 className="font-bold text-base mb-3 text-[#1F512A]" data-testid={`text-contact-title-${index}`}>  
                     {contact.title}  
                   </h3>  
-                  <p className="text-white/85 text-sm" data-testid={`text-contact-info-${index}`}>  
+                  <p className="text-[#1F512A]/85 text-sm" data-testid={`text-contact-info-${index}`}>  
                     {contact.info}  
                   </p>  
                 </CardContent>  
@@ -369,12 +369,12 @@ export const Frame = (): JSX.Element => {
           <div className="flex items-center justify-center gap-3 mb-6 animate-fade-in-up">  
             <img  
               className="w-5 h-8"  
-              alt="SB Designs Logo"  
-              src="/assets/icon2.png"  
+              alt="pantograph Logo"  
+              src="/assets/pantograph-mark.svg"  
             />  
-            <span className="text-xl font-medium text-white">SB Designs</span>  
+            <span className="text-xl font-medium text-[#1F512A]">pantograph</span>  
           </div>  
-          <p className="text-white/80 text-sm animate-fade-in-up delay-200" data-testid="text-copyright">© SB Designs {new Date().getFullYear()}</p>
+          <p className="text-[#1F512A]/80 text-sm animate-fade-in-up delay-200" data-testid="text-copyright">© pantograph {new Date().getFullYear()}</p>
         </div>  
       </footer>
     </div>

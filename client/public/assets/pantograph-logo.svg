@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" role="img" aria-labelledby="title">
+  <title id="title">pantograph</title>
+  <g fill="#1F512A" font-family="'Kumbh Sans', Arial, sans-serif" font-size="150" font-weight="500" letter-spacing="8">
+    <text x="45" y="157">pant</text>
+    <text x="710" y="157">graph</text>
+  </g>
+  <g transform="translate(550 110)">
+    <path d="M0 -78 L78 0 L0 78 L-78 0 Z" fill="#1F512A"/>
+    <path d="M0 -43 L43 0 L0 43 L-43 0 Z" fill="#F2EDE9"/>
+  </g>
+</svg>
