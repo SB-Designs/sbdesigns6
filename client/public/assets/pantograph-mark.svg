@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1344 256" role="img" aria-labelledby="title">
+  <title id="title">pantograph</title>
+  <g transform="matrix(.141195 0 0 .141195 -4.401545 -46.51463)" fill="#1F512A" font-family="monospace" font-size="1227.222">
+    <text x="779.153" y="1569.676">pant</text>
+  </g>
+  <g transform="matrix(.317315 0 0 .317315 -170.266477 -142.279097)" fill="#1F512A" font-family="monospace" font-size="546.1" stroke="#1F512A" stroke-width="3.15">
+    <text x="2802.09" y="976.343">graph</text>
+  </g>
+  <g transform="matrix(.143243 .143243 -.143243 .143243 455.085262 -261.993547)">
+    <rect x="1659.904" y="520.616" width="522.875" height="522.875" fill="#EBEBEB" fill-opacity="0" stroke="#009B5B" stroke-width="123.41" stroke-linecap="round" stroke-miterlimit="1.5"/>
+  </g>
+</svg>

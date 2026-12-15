@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -12,14 +12,14 @@
 
 @layer base {
   :root {
-    --background: 210 35% 19%;
-    --foreground: 222.2 47.4% 11.2%;
+    --background: 43 20% 93%;
+    --foreground: 137 43% 21%;
 
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 47.4% 11.2%;
+    --popover: 0 0% 92%;
+    --popover-foreground: 137 43% 21%;
 
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
@@ -27,26 +27,26 @@
     --card: transparent;
     --card-foreground: 222.2 47.4% 11.2%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 137 43% 21%;
+    --primary-foreground: 35 31% 94%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 0 0% 92%;
+    --secondary-foreground: 137 43% 21%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 0 0% 92%;
+    --accent-foreground: 137 43% 21%;
 
     --destructive: 0 100% 50%;
     --destructive-foreground: 210 40% 98%;
 
-    --ring: 215 20.2% 65.1%;
+    --ring: 137 43% 21%;
 
     --radius: 0.5rem;
   }
 
   .dark {
-    --background: 210 35% 19%;
-    --foreground: 213 31% 91%;
+    --background: 137 43% 21%;
+    --foreground: 35 31% 94%;
 
     --muted: 223 47% 11%;
     --muted-foreground: 215.4 16.3% 56.9%;
@@ -85,11 +85,19 @@
 
   body {
     @apply text-foreground;
-    background: linear-gradient(135deg, #0F1419 0%, #1E2D43 25%, #2D1B69 50%, #1E2D43 75%, #0F1419 100%);
+    background: #F2EDE9;
     background-attachment: fixed;
-    font-family: 'Kumbh Sans', sans-serif;
+    font-family: 'DM Sans', sans-serif;
     font-feature-settings: "rlig" 1, "calt" 1;
     min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'DM Serif Display', serif;
+  }
+
+  .font-dm-mono {
+    font-family: 'DM Mono', monospace;
   }
 
   /* Custom animations */
