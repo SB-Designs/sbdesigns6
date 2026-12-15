@@ -4,17 +4,18 @@ import { Button } from "@/components/ui/button";
 
 const navigationItems = [
   { label: "Projects", href: "#projects" },
-  { label: "Companies", href: "#subsidiaries" },
+  { label: "Companies", href: "#contact" },
 ];
 
 const projectsData = [
+
   {
-    title: "AeroMix",
-    description: "Portable in-flight entertainment.",
-    image: "/assets/aeromix.png",
-    status: "IN DEVELOPMENT",
+    title: "Trackle",
+    description: "The UK railway station game.",
+    image: "/assets/trackle.png",
+    status: "BETA PROGRAMME",
     statusColor: "bg-[#1F512A]",
-    link: "https://aeromix.pages.dev",
+    link: "https://trackle.pages.dev",
   },
   {
     title: "Chelmsford Bus Simulator",
@@ -25,14 +26,6 @@ const projectsData = [
     link: "https://transport.pages.dev",
   },
   {
-    title: "Echoes of a Dying World",
-    description: "An all new video game. (by HeadQR)",
-    image: "/assets/headqr.png",
-    status: "IN DEVELOPMENT",
-    statusColor: "bg-[#1F512A]",
-    link: "https://github.com/headqr",
-  },
-  {
     title: "SB Photos",
     description: "Aviation and wildlife photography.",
     image: "/assets/sbphotos.png",
@@ -41,29 +34,21 @@ const projectsData = [
     link: "https://sbphotos.pages.dev",
   },
   {
+    title: "AeroMix",
+    description: "Portable in-flight entertainment.",
+    image: "/assets/aeromix.png",
+    status: "IN DEVELOPMENT",
+    statusColor: "bg-[#1F512A]",
+    link: "https://aeromix.pages.dev",
+  },
+  {
     title: "ticketnow",
     description: "A bus ticketing system.",
     image: "/assets/ticketnow.png",
     status: "IN DEVELOPMENT",
     statusColor: "bg-[#1F512A]",
-    link: "https://github.com/point2pointuk",
-  },
-  {
-    title: "Trackle",
-    description: "The UK railway station game.",
-    image: "/assets/trackle.png",
-    status: "BETA PROGRAMME",
-    statusColor: "bg-[#1F512A]",
-    link: "https://trackle.pages.dev",
-  },
-  {
-    title: "Zenity",
-    description: "A wellbeing and mental health app. (by Zenity Team)",
-    image: "/assets/zenity.png",
-    status: "IN DEVELOPMENT",
-    statusColor: "bg-[#1F512A]",
-    link: "https://github.com/zenitydevs",
-  },
+    link: "https://projecttransport.pages.dev",
+  }
 ];
 
 const subsidiariesData = [
@@ -73,17 +58,11 @@ const subsidiariesData = [
     image: "/assets/pt.png",
     link: "https://transport.pages.dev",
   },
-  {
-    title: "HeadQR",
-    description: "Developer of HeadQR.",
-    image: "/assets/headqr.png",
-    link: "https://headqr.pages.dev",
-  },
     {
     title: "Lev868",
     description: "Partner of Lev868.",
     image: "/assets/lev868.png",
-    link: "https://lev868.dynv6.net",
+    link: "https://lev868.com",
   },
   {
     title: "TurquoiseTNT",
@@ -91,39 +70,18 @@ const subsidiariesData = [
     image: "/assets/tnt.png",
     link: "https://turquoisetnt.one",
   },
-  {
-    title: "Zenity",
-    description: "Developer of Zenity.",
-    image: "/assets/zenity.png",
-    link: "https://github.com/ZenityDevs",
-  },
-];
-
-const wallpapersData = [
-  {
-    title: "Stellar (2025)",
-    description: "Star themed wallpapers, with a slight grainy touch.",
-    image: "/assets/stellar.png",
-    link: "https://sbdev.zone.id/stellar",
-  },
-  {
-    title: "Lumina (2026)",
-    description: "Dark sky themed wallpapers - black with a band of colour!",
-    image: "/assets/lumina.png",
-    link: "https://sbdev.zone.id/lumina",
-  },
 ];
 
 const contactData = [
   {
     title: "Email",
-    info: "hello@sbdesigns.is-a.dev",
-    link: "mailto:hello@sbdesigns.is-a.dev",
+    info: "hello@pantograph.uk",
+    link: "mailto:hello@pantograph.uk",
   },
   {
     title: "Status",
     info: "See which services are up (or sadly down).",
-    link: "https://status.sbdesigns.is-a.dev",
+    link: "https://status.pantograph.uk",
   },
 ];
 
@@ -189,10 +147,10 @@ export const Frame = (): JSX.Element => {
       <section className="min-h-screen flex items-center justify-center px-4 text-center relative overflow-hidden">
         <div className={`max-w-lg lg:max-w-xl mx-auto space-y-8 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
           <h1 className={`text-4xl lg:text-6xl xl:text-7xl font-bold leading-tight text-[#1F512A] transition-all duration-1200 ${isVisible ? 'animate-fade-in-up' : ''}`}> 
-            Coding From Track to Taxiway
+            Innovation, <i>Electrified</i>
           </h1> 
           <p className={`text-base lg:text-xl text-[#1F512A]/90 font-medium transition-all duration-1200 delay-300 ${isVisible ? 'animate-fade-in-up' : ''}`}> 
-            We're pantograph, experienced in building travel and transport apps, games and more!
+            Innovative technology driving a more connected, seamless and intelligent travel and transport industry.
           </p> 
           <Button 
             className="bg-[#1F512A] hover:bg-[#163B20] text-[#F2EDE9] px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1" 
@@ -213,11 +171,9 @@ export const Frame = (): JSX.Element => {
         <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('about') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
           <h2 className={`text-2xl lg:text-3xl font-bold text-[#1F512A] transition-all duration-800 ${visibleSections.has('about') ? 'animate-slide-in-left' : ''}`} data-testid="heading-about">About Us</h2> 
           <p className={`text-[#1F512A]/90 text-base lg:text-lg leading-relaxed font-medium transition-all duration-800 delay-200 ${visibleSections.has('about') ? 'animate-slide-in-right' : ''}`}> 
-            Founded in 2022, we are pantograph, a small technology company from 
-            London, United Kingdom. We specialise in app/website development, as 
-            well as graphic design. Most of our projects are based on travel and 
-            aviation, as well as user-friendly apps to try to help improve your 
-            life.
+            We're Pantograph, a multimedia company from London, specialising in transport and technology. Founded by Sebastian (SB Designs) in 2022, Pantograph was born from a 
+            longstanding fascination with both technology and transport. With a desire to bring these two worlds together, he set out to build a brand that strives to explore, document and celebrate the systems, 
+            innovations and ideas that keep the world moving. From graphic design and digital experiences to transport games, we aim to create work that informs, inspires and connects.
           </p>  
         </div> 
       </section> 
@@ -299,41 +255,7 @@ export const Frame = (): JSX.Element => {
           </div>  
         </div>  
       </section>  
-      {/* Wallpapers Section */}  
-      <section id="wallpapers" className="px-4 py-12">  
-        <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('wallpapers') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
-          <h2 className={`text-2xl lg:text-3xl font-bold text-[#1F512A] transition-all duration-800 ${visibleSections.has('wallpapers') ? 'animate-slide-in-left' : ''}`} data-testid="heading-wallpapers">Wallpapers</h2>  
-          <div className="grid grid-cols-1 gap-4">  
-            {wallpapersData.map((wallpaper, index) => (  
-              <Card  
-                key={index}  
-                className={`bg-[#EBEBEB] border-[#1F512A]/20 overflow-hidden backdrop-blur-sm cursor-pointer hover:bg-[#E8E8E8] hover:border-[#1F512A]/40 transition-all duration-500 shadow-lg hover:shadow-xl hover:scale-105 hover:-translate-y-2 ${visibleSections.has('wallpapers') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}  
-                style={{ animationDelay: `${index * 150}ms` }}  
-                data-testid={`card-wallpaper-${index}`}  
-                onClick={() => window.open(wallpaper.link, '_blank')}  
-              >  
-                <CardContent className="p-4">  
-                  <div className="flex items-center gap-4">  
-                    <img  
-                      className="w-14 h-14 rounded-xl object-cover flex-shrink-0 transition-transform duration-300 hover:scale-110"  
-                      alt={wallpaper.title}  
-                      src={wallpaper.image}  
-                    />  
-                    <div className="flex-1 min-w-0">  
-                      <h3 className="font-dm-mono font-medium text-base mb-1 text-[#1F512A]" data-testid={`text-wallpaper-title-${index}`}>
-                        {wallpaper.title}  
-                      </h3>  
-                      <p className="text-[#1F512A]/85 text-sm" data-testid={`text-wallpaper-description-${index}`}>  
-                        {wallpaper.description}  
-                      </p>  
-                    </div>  
-                  </div>  
-                </CardContent>  
-              </Card>  
-            ))}  
-          </div>  
-        </div>  
-      </section>  
+
       {/* Contact Section */}  
       <section id="contact" className="px-4 py-12">  
         <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('contact') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
@@ -370,7 +292,7 @@ export const Frame = (): JSX.Element => {
               src="/assets/pantograph-logo.png"
             />  
           </div>  
-          <p className="text-[#1F512A]/80 text-sm animate-fade-in-up delay-200" data-testid="text-copyright">© pantograph {new Date().getFullYear()}</p>
+          <p className="text-[#1F512A]/80 text-sm animate-fade-in-up delay-200" data-testid="text-copyright">© {new Date().getFullYear()}</p>
         </div>  
       </footer>
     </div>
