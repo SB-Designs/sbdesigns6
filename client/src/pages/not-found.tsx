@@ -22,15 +22,18 @@ export default function NotFound(): JSX.Element {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#F2EDE9] text-[#1F512A] font-['DM_Sans'] overflow-x-hidden flex flex-col">
+    <div className="min-h-screen bg-slate-800 text-white font-['Kumbh_Sans'] overflow-x-hidden flex flex-col">
       {/* Fixed Header with Liquid Glass Effect */}
       <header className={`fixed top-0 left-0 right-0 z-50 px-4 py-4 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>
-        <div className="flex items-center justify-between max-w-lg mx-auto bg-[#EBEBEB]/80 backdrop-blur-md rounded-full px-4 py-4 border border-[#1F512A]/20">
-          <img
-            className="h-7 w-auto max-w-[150px]"
-            alt="pantograph"
-            src="/assets/pantograph-logo.png"
-          />
+        <div className="flex items-center justify-between max-w-sm lg:max-w-md mx-auto bg-white/10 backdrop-blur-md rounded-full px-6 py-3 border border-white/20">
+          <div className="flex items-center gap-2">
+            <img
+              className="w-4 h-6"
+              alt="SB Designs Logo"
+              src="/assets/icon.png"
+            />
+            <span className="text-sm font-medium">SB Designs</span>
+          </div>
           <div className="flex gap-1">
             {navigationItems.map((item, index) => (
               <Button
@@ -38,7 +41,7 @@ export default function NotFound(): JSX.Element {
                 variant="ghost"
                 size="sm"
                 onClick={() => scrollToSection(item.href)}
-                className={`text-xs px-2 py-1 text-[#1F512A]/80 hover:text-[#1F512A] hover:bg-[#1F512A]/10 rounded-full transition-all duration-500 hover:scale-105 ${isVisible ? 'animate-slide-in-right' : ''}`}
+                className={`text-xs px-3 py-1 text-white/80 hover:text-white hover:bg-white/20 rounded-full transition-all duration-500 hover:scale-105 ${isVisible ? 'animate-slide-in-right' : ''}`}
                 style={{ animationDelay: `${index * 100}ms` }}
                 data-testid={`nav-${item.href.slice(1)}`}
               >
@@ -52,17 +55,17 @@ export default function NotFound(): JSX.Element {
       {/* Hero Section */}
       <section className="flex-1 flex items-center justify-center px-4 text-center pt-20">
         <div className={`max-w-lg lg:max-w-xl mx-auto space-y-8 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h1 className={`text-4xl lg:text-6xl xl:text-7xl font-bold leading-tight text-[#1F512A] transition-all duration-1200 ${isVisible ? 'animate-fade-in-up' : ''}`}>
+          <h1 className={`text-4xl lg:text-6xl xl:text-7xl font-bold leading-tight text-white transition-all duration-1200 ${isVisible ? 'animate-fade-in-up' : ''}`}>
             404
           </h1>
-          <h2 className={`text-2xl lg:text-4xl font-bold text-[#1F512A]/90 transition-all duration-1200 delay-100 ${isVisible ? 'animate-fade-in-up' : ''}`}>
+          <h2 className={`text-2xl lg:text-4xl font-bold text-white/90 transition-all duration-1200 delay-100 ${isVisible ? 'animate-fade-in-up' : ''}`}>
             Page Not Found
           </h2>
-          <p className={`text-base lg:text-xl text-[#1F512A]/80 font-medium transition-all duration-1200 delay-200 ${isVisible ? 'animate-fade-in-up' : ''}`}>
+          <p className={`text-base lg:text-xl text-white/80 font-medium transition-all duration-1200 delay-200 ${isVisible ? 'animate-fade-in-up' : ''}`}>
             Did you forget to add the page to the router?
           </p>
           <Button
-            className="bg-[#1F512A] hover:bg-[#163B20] text-[#F2EDE9] px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1"
+            className="bg-teal-500 hover:bg-teal-600 text-white px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1"
             data-testid="button-back"
             onClick={navigateHome}
           >
@@ -76,12 +79,13 @@ export default function NotFound(): JSX.Element {
         <div className="max-w-sm lg:max-w-md mx-auto text-center space-y-6">
           <div className="flex items-center justify-center gap-3 mb-6 animate-fade-in-up">
             <img
-              className="h-10 w-auto"
-              alt="pantograph Logo"
-              src="/assets/pantograph-logo.png"
+              className="w-5 h-8"
+              alt="SB Designs Logo"
+              src="/assets/icon2.png"
             />
+            <span className="text-xl font-medium text-white">SB Designs</span>
           </div>
-          <p className="text-[#1F512A]/80 text-sm animate-fade-in-up delay-200" data-testid="text-copyright">@gosbdev | © pantograph {new Date().getFullYear()}</p>
+          <p className="text-white/80 text-sm animate-fade-in-up delay-200" data-testid="text-copyright">@gosbdev | © SB Designs {new Date().getFullYear()}</p>
         </div>
       </footer>
     </div>
