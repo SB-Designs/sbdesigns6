@@ -166,7 +166,7 @@ export const Frame = (): JSX.Element => {
           <img
             className="h-7 w-auto max-w-[150px]"
             alt="pantograph"
-            src="/assets/pantograph-logo.svg"
+            src="/assets/pantograph-logo.png"
           />
           <div className="flex gap-1">
             {navigationItems.map((item, index) => (
@@ -242,7 +242,7 @@ export const Frame = (): JSX.Element => {
                       src={project.image}  
                     />
                     <div className="flex-1 min-w-0"> 
-                      <h3 className="font-bold text-base mb-1 text-[#1F512A]" data-testid={`text-title-${index}`}> 
+                      <h3 className="font-dm-mono font-medium text-base mb-1 text-[#1F512A]" data-testid={`text-title-${index}`}>
                         {project.title}  
                       </h3> 
                       <p className="text-[#1F512A]/85 text-sm mb-2" data-testid={`text-description-${index}`}> 
@@ -285,7 +285,7 @@ export const Frame = (): JSX.Element => {
                       src={subsidiary.image}  
                     />  
                     <div className="flex-1 min-w-0">  
-                      <h3 className="font-bold text-base mb-1 text-[#1F512A]" data-testid={`text-subsidiary-title-${index}`}>  
+                      <h3 className="font-dm-mono font-medium text-base mb-1 text-[#1F512A]" data-testid={`text-subsidiary-title-${index}`}>
                         {subsidiary.title}  
                       </h3>  
                       <p className="text-[#1F512A]/85 text-sm" data-testid={`text-subsidiary-description-${index}`}>  
@@ -320,7 +320,7 @@ export const Frame = (): JSX.Element => {
                       src={wallpaper.image}  
                     />  
                     <div className="flex-1 min-w-0">  
-                      <h3 className="font-bold text-base mb-1 text-[#1F512A]" data-testid={`text-wallpaper-title-${index}`}>  
+                      <h3 className="font-dm-mono font-medium text-base mb-1 text-[#1F512A]" data-testid={`text-wallpaper-title-${index}`}>
                         {wallpaper.title}  
                       </h3>  
                       <p className="text-[#1F512A]/85 text-sm" data-testid={`text-wallpaper-description-${index}`}>  
@@ -348,7 +348,7 @@ export const Frame = (): JSX.Element => {
                 onClick={() => window.open(contact.link, '_blank')}
               >
                 <CardContent className="p-5 text-center">  
-                  <h3 className="font-bold text-base mb-3 text-[#1F512A]" data-testid={`text-contact-title-${index}`}>  
+                  <h3 className="font-dm-mono font-medium text-base mb-3 text-[#1F512A]" data-testid={`text-contact-title-${index}`}>
                     {contact.title}  
                   </h3>  
                   <p className="text-[#1F512A]/85 text-sm" data-testid={`text-contact-info-${index}`}>  
@@ -367,7 +367,7 @@ export const Frame = (): JSX.Element => {
             <img  
               className="h-10 w-auto"
               alt="pantograph Logo"  
-              src="/assets/pantograph-mark.svg"  
+              src="/assets/pantograph-logo.png"
             />  
           </div>  
           <p className="text-[#1F512A]/80 text-sm animate-fade-in-up delay-200" data-testid="text-copyright">© pantograph {new Date().getFullYear()}</p>

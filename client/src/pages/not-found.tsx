@@ -29,7 +29,7 @@ export default function NotFound(): JSX.Element {
           <img
             className="h-7 w-auto max-w-[150px]"
             alt="pantograph"
-            src="/assets/pantograph-logo.svg"
+            src="/assets/pantograph-logo.png"
           />
           <div className="flex gap-1">
             {navigationItems.map((item, index) => (
@@ -78,7 +78,7 @@ export default function NotFound(): JSX.Element {
             <img
               className="h-10 w-auto"
               alt="pantograph Logo"
-              src="/assets/pantograph-mark.svg"
+              src="/assets/pantograph-logo.png"
             />
           </div>
           <p className="text-[#1F512A]/80 text-sm animate-fade-in-up delay-200" data-testid="text-copyright">@gosbdev | © pantograph {new Date().getFullYear()}</p>
