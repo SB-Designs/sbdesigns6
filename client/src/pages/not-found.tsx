@@ -22,13 +22,13 @@ export default function NotFound(): JSX.Element {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#F2EDE9] text-[#1F512A] font-['Kumbh_Sans'] overflow-x-hidden flex flex-col">
+    <div className="min-h-screen bg-[#F2EDE9] text-[#1F512A] font-['DM_Sans'] overflow-x-hidden flex flex-col">
       {/* Fixed Header with Liquid Glass Effect */}
       <header className={`fixed top-0 left-0 right-0 z-50 px-4 py-4 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>
         <div className="flex items-center justify-between max-w-sm lg:max-w-md mx-auto bg-[#EBEBEB]/80 backdrop-blur-md rounded-full px-6 py-3 border border-[#1F512A]/20">
           <div className="flex items-center gap-2">
             <img
-              className="w-4 h-6"
+              className="h-6 w-auto"
               alt="pantograph Logo"
               src="/assets/pantograph-mark.svg"
             />
@@ -79,7 +79,7 @@ export default function NotFound(): JSX.Element {
         <div className="max-w-sm lg:max-w-md mx-auto text-center space-y-6">
           <div className="flex items-center justify-center gap-3 mb-6 animate-fade-in-up">
             <img
-              className="w-5 h-8"
+              className="h-8 w-auto"
               alt="pantograph Logo"
               src="/assets/pantograph-mark.svg"
             />
